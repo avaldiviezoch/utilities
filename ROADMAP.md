@@ -135,11 +135,11 @@ Construir un portal de herramientas web gratuitas en una sola aplicación, organ
 - [ ] Tonos de color (tones)
 - [ ] Esquema de color monocromático
 
-**Entrada pendiente de confirmar:** el mensaje original termina con «Quitar color de la im…». Se conserva aquí para no perderla; podría coincidir con «Quitar color» de manipulación de imágenes. No se cuenta como una nueva utilidad hasta aclarar el alcance.
+**Alcance confirmado:** Quitar color de la imagen elimina el color seleccionado por píxel o código HEX en toda la imagen, con distancia ajustable, controles a la izquierda y vista previa a la derecha. Exporta PNG con transparencia.
 
 ## 8. Texto
 
-Categoría reservada para organizar utilidades de texto y ampliar posteriormente. La herramienta PDF a texto ya está implementada en Documentos/PDF; su ubicación en la navegación podrá definirse al reorganizar la aplicación.
+PDF a texto pertenece a esta categoría en la navegación desde v2.2. Se ampliará con nuevas herramientas.
 
 ## 9. Orden de trabajo propuesto
 
@@ -151,3 +151,4 @@ Categoría reservada para organizar utilidades de texto y ampliar posteriormente
 6. Definir las nuevas herramientas de texto.
 
 El orden es preliminar; las prioridades se podrán ajustar a medida que se acuerden nuevas funcionalidades. Las denominaciones del listado provienen del pedido del usuario; cuando alguna sea ambigua (por ejemplo, «Cubrir», «Cambiar imagen» o «Simétrico»), precisar su comportamiento al implementarla.
+
