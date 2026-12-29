@@ -1,7 +1,7 @@
 # Utilities — Hoja de ruta del proyecto
 
 **Fecha de registro:** 29 de diciembre de 2026  
-**Versión de referencia:** Utilities v2.0  
+**Versión de referencia:** Utilities v2.2  
 **Repositorio:** https://github.com/avaldiviezoch/utilities  
 **Aplicación:** https://avaldiviezoch.github.io/utilities/
 
@@ -30,7 +30,7 @@ Construir un portal de herramientas web gratuitas en una sola aplicación, organ
 - [x] Firmar PDF (firma visual)
 - [x] PDF a texto (texto seleccionable, sin OCR)
 
-**Validación:** 15 pruebas funcionales superadas en la versión publicada v2.0 (archivos sintéticos). La conversión Word/PDF puede variar con formatos complejos y la firma visual no constituye una firma digital certificada.
+**Validación:** 15 pruebas funcionales superadas nuevamente en la versión publicada v2.2 (archivos sintéticos). La conversión Word/PDF puede variar con formatos complejos y la firma visual no constituye una firma digital certificada.
 
 ## 3. Imágenes — Ajustes, filtros y efectos
 
@@ -72,7 +72,7 @@ Construir un portal de herramientas web gratuitas en una sola aplicación, organ
 - [ ] Círculo de recorte
 - [ ] Duplicar
 - [ ] Esquinas redondeadas
-- [ ] Quitar color
+- [x] Quitar color
 - [ ] Quitar el fondo blanco
 - [ ] Recortar
 - [ ] Selector de color de imagen
@@ -135,7 +135,7 @@ Construir un portal de herramientas web gratuitas en una sola aplicación, organ
 - [ ] Tonos de color (tones)
 - [ ] Esquema de color monocromático
 
-**Alcance confirmado:** Quitar color de la imagen elimina el color seleccionado por píxel o código HEX en toda la imagen, con distancia ajustable, controles a la izquierda y vista previa a la derecha. Exporta PNG con transparencia.
+**Alcance confirmado:** Quitar color de la imagen elimina el color seleccionado por píxel o código HEX en toda la imagen, con distancia ajustable, controles a la izquierda y vista previa a la derecha. Exporta PNG con transparencia. Validado en v2.2: 8 de 8 pruebas superadas. Cada procesamiento se calcula desde la imagen original.
 
 ## 8. Texto
 
@@ -151,4 +151,3 @@ PDF a texto pertenece a esta categoría en la navegación desde v2.2. Se ampliar
 6. Definir las nuevas herramientas de texto.
 
 El orden es preliminar; las prioridades se podrán ajustar a medida que se acuerden nuevas funcionalidades. Las denominaciones del listado provienen del pedido del usuario; cuando alguna sea ambigua (por ejemplo, «Cubrir», «Cambiar imagen» o «Simétrico»), precisar su comportamiento al implementarla.
-
